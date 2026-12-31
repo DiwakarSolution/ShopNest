@@ -11,6 +11,7 @@ Week 05 Minor Project. Built with React, Vite, Redux Toolkit, React Router and t
 - Loading and error states, responsive layout
 
 ## Run
+    git clone https://github.com/DiwakarSolution/ShopNest.git
     npm install
     npm run dev
 
