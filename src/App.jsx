@@ -1,16 +1,18 @@
-import { useEffect } from 'react'
-import { useDispatch } from 'react-redux'
-import { Routes, Route } from 'react-router-dom'
-import { fetchProducts } from './store/productsSlice'
-import Navbar from './components/Navbar'
-import Home from './pages/Home'
-import Products from './pages/Products'
-import ProductDetails from './pages/ProductDetails'
-import Cart from './pages/Cart'
+import { useEffect } from "react";
+import { useDispatch } from "react-redux";
+import { Routes, Route } from "react-router-dom";
+import { fetchProducts } from "./store/productsSlice";
+import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
+import Products from "./pages/Products";
+import ProductDetails from "./pages/ProductDetails";
+import Cart from "./pages/Cart";
 
 export default function App() {
-  const dispatch = useDispatch()
-  useEffect(() => { dispatch(fetchProducts()) }, [dispatch])
+  const dispatch = useDispatch();
+  useEffect(() => {
+    dispatch(fetchProducts());
+  }, [dispatch]);
   return (
     <>
       <Navbar />
@@ -24,5 +26,5 @@ export default function App() {
         </Routes>
       </main>
     </>
-  )
+  );
 }
